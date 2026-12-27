@@ -1,4 +1,4 @@
-# Task 4 — Secure Application Integration
+# Secure Application Integration
 
 A beginner-friendly internship portal demo with a frontend, Express API, SQLite persistence, server-side validation, security middleware, and integration tests.
 
