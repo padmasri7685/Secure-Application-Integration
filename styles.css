@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #1e293b; background: #f1f5f9; line-height: 1.5; }
+.hero { background: #173b67; color: white; text-align: center; padding: 2.5rem 1rem; }
+.hero h1 { margin: 0 0 .5rem; }
+.container { width: min(1000px, 92%); margin: 2rem auto; display: grid; gap: 2rem; }
+section { background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 18px #0f172a12; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.card { border: 1px solid #dbe3ee; padding: 1rem; border-radius: 10px; }
+.card h3 { margin-top: 0; color: #173b67; }
+label { display: block; margin: 1rem 0; font-weight: 600; }
+input, select { display: block; width: 100%; margin-top: .4rem; padding: .75rem; border: 1px solid #cbd5e1; border-radius: 7px; font: inherit; }
+button { border: 0; border-radius: 7px; background: #1763a6; color: white; padding: .75rem 1rem; cursor: pointer; font: inherit; }
+button:disabled { opacity: .6; cursor: wait; }
+#form-status, #internship-status { min-height: 1.5rem; }
+footer { text-align: center; padding: 1.5rem; color: #64748b; }
+@media (min-width: 800px) { .container { grid-template-columns: 1fr 1fr; align-items: start; } }

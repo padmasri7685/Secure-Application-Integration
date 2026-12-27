@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Portal | Secure Applications</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Internship Portal</h1>
+    <p>Explore opportunities and submit a secure application.</p>
+  </header>
+  <main class="container">
+    <section>
+      <h2>Available Internships</h2>
+      <p id="internship-status" role="status">Loading internships…</p>
+      <button id="retry-button" hidden>Retry loading</button>
+      <div id="internship-list" class="cards"></div>
+    </section>
+    <section class="form-section">
+      <h2>Apply for an Internship</h2>
+      <form id="application-form">
+        <label>Full name <input name="fullName" required minlength="2" maxlength="80" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+        <label>Phone number <input name="phone" type="tel" required pattern="[0-9+() -]{7,20}" maxlength="20" autocomplete="tel"></label>
+        <label>Internship
+          <select name="internshipId" id="internship-select" required>
+            <option value="">Select an internship</option>
+          </select>
+        </label>
+        <label>Resume URL <input name="resumeUrl" type="url" required maxlength="300" placeholder="https://example.com/resume.pdf"></label>
+        <button type="submit" id="submit-button">Submit Application</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>Secure Application Integration · Task 4</footer>
+  <script src="app.js"></script>
+</body>
+</html>
